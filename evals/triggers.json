@@ -1,0 +1,22 @@
+{
+  "should_trigger": [
+    "~/.t3/worktrees is 145GB, clean up the old agent worktrees safely",
+    "delete all local branches that are already merged",
+    "I have two clones of the same repo after renaming it on github, which one can go?",
+    "docker is eating 100GB, what can I remove without losing data",
+    "prune stale worktrees but don't touch anything with uncommitted work",
+    "set up a weekly cleanup for worktrees and branches",
+    "some worktrees say gitdir missing, are they safe to delete?",
+    "free up disk space from old scratch folders and dangling volumes"
+  ],
+  "should_not_trigger": [
+    "reorganise my code folder into products and clients",
+    "delete the unused neon projects and vercel integrations",
+    "git rebase my branch onto main",
+    "create a worktree for a new feature",
+    "remove the railway leftovers from this repo",
+    "my repo history has a secret in it, rewrite it",
+    "set up per-worktree databases",
+    "why is my laptop slow"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "workspace-cleanup",
+  "title": "Workspace Cleanup",
+  "tagline": "Dry-run-first cleanup of worktrees, branches, duplicate clones and Docker that never loses work.",
+  "category": "ops",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "git",
+    "bash>=4"
+  ],
+  "works_with": [
+    "project-registry",
+    "project-bootstrap"
+  ],
+  "triggers": [
+    "clean up my worktrees",
+    "prune merged branches",
+    "remove duplicate clones",
+    "docker is using too much space"
+  ]
+}
