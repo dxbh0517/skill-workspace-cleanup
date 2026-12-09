@@ -7,6 +7,11 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      # Pinned to a minor tag within the current major by depbot: a floating
+      # major tag would adopt new releases the day they publish (no cooldown,
+      # no reproducibility). depbot's next minor run re-pins to the newest
+      # in-major patch tag that clears the 3-day cooldown; a major run proposes
+      # the jump to the next major (checkout v7, setup-python v7).
       - uses: actions/checkout@v4.4.0
       - uses: actions/setup-python@v5.6.0
         with:
